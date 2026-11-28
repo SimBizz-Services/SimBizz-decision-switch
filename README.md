@@ -1,6 +1,8 @@
-# Decision Switch
+# SimBizz Decision Switch
 
-A simple, responsive yes-or-no random picker for everyday decisions.
+**A little clarity, on demand.**
+
+SimBizz Decision Switch is a simple, responsive yes-or-no random picker for everyday decisions, maintained by **SimBizz**.
 
 Type a question, select **Make a random pick**, and the app returns **YES** or **NO**. You can also make a pick without entering a question. Your recent questions and results appear in the history panel.
 
@@ -19,7 +21,7 @@ The app can also be hosted as a static website using GitHub Pages.
 1. Open **Settings → Pages**.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
 3. Select the `main` branch and `/ (root)`, then save.
-4. GitHub Pages will publish the app at `https://razorjetinz.github.io/decision-switch/`.
+4. GitHub Pages will publish the app at `https://simbizz-services.github.io/SimBizz-decision-switch/`.
 
 ## Privacy
 
@@ -34,6 +36,10 @@ As with other browser-local data, clearing the browser's site data or using a di
 - Vanilla JavaScript
 - Browser Web Crypto API for random selection when available
 - `localStorage` for on-device history
+
+## Maintained by SimBizz
+
+Repository: [SimBizz-Services/SimBizz-decision-switch](https://github.com/SimBizz-Services/SimBizz-decision-switch)
 
 ## Licence
 
