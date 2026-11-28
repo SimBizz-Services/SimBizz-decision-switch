@@ -35,8 +35,9 @@ button { -webkit-tap-highlight-color: transparent; }
 .brand-symbol span:nth-child(1) { height: 8px; opacity: .7; }
 .brand-symbol span:nth-child(2) { height: 15px; }
 .brand-symbol span:nth-child(3) { height: 11px; opacity: .8; }
-.brand-name { font-size: 15px; font-weight: 760; letter-spacing: -.055em; }
-.brand-name span { color: var(--blue); }
+.brand-name { display: inline-flex; align-items: baseline; gap: 8px; font-size: 14px; font-weight: 780; letter-spacing: -.045em; }
+.brand-name strong { color: var(--ink); font-weight: 800; }
+.brand-name span { color: var(--blue); font-size: 12px; font-weight: 680; letter-spacing: -.02em; }
 .header-note { display: flex; align-items: center; gap: 8px; color: #6f7d90; font-size: 11px; font-weight: 550; letter-spacing: .015em; }
 .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #29b58e; box-shadow: 0 0 0 4px rgba(41, 181, 142, .11); }
 .intro { max-width: 700px; padding: 76px 0 36px; }
