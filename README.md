@@ -43,4 +43,4 @@ Repository: [SimBizz-Services/SimBizz-decision-switch](https://github.com/SimBiz
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+Apache License, Version 2.0 (`Apache-2.0`). See [LICENSE](LICENSE) for the complete licence text.
