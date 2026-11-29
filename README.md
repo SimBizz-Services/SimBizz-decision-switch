@@ -2,7 +2,7 @@
 
 **A little clarity, on demand.**
 
-SimBizz Decision Switch is a simple, responsive yes-or-no random picker for everyday decisions, maintained by **SimBizz**.
+SimBizz Decision Switch is a simple, responsive yes-or-no random picker for everyday decisions, built and maintained by **SimBizz**.
 
 Type a question, select **Make a random pick**, and the app returns **YES** or **NO**. You can also make a pick without entering a question. Your recent questions and results appear in the history panel.
 
@@ -14,7 +14,7 @@ No installation, account, API key, server, or build step is required.
 2. Open `index.html` in a modern web browser.
 3. Type an optional question and select **Make a random pick**.
 
-The app can also be hosted as a static website using GitHub Pages.
+The app can also be hosted as a static website using GitHub Pages, provided the files are used without modification and the SRUL terms are followed.
 
 ## Publish with GitHub Pages
 
@@ -37,10 +37,18 @@ As with other browser-local data, clearing the browser's site data or using a di
 - Browser Web Crypto API for random selection when available
 - `localStorage` for on-device history
 
-## Maintained by SimBizz
+## Ownership
+
+SimBizz is the owner of SimBizz Decision Switch. All ownership and intellectual property rights remain with SimBizz. No ownership is transferred to users or recipients.
 
 Repository: [SimBizz-Services/SimBizz-decision-switch](https://github.com/SimBizz-Services/SimBizz-decision-switch)
 
-## Licence
+## License
 
-Apache License, Version 2.0 (`Apache-2.0`). See [LICENSE](LICENSE) for the complete licence text.
+**SimBizz Restricted Use License (SRUL) 1.0**
+
+Everyone may use and run the app, including for commercial purposes, provided they use it in its unmodified form. Modifying the software, creating derivative versions, removing SimBizz branding or ownership notices, or claiming the app as someone else's work is not permitted without prior written permission from SimBizz.
+
+Complete terms: [LICENSE](LICENSE).
+
+This is a custom, source-available license, not an OSI-approved open-source license.
